@@ -1,0 +1,13 @@
+[package]
+name = "audselect_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = {version = "0.16.0", features=["asio"]}
+
+serde = {version = "1.0.219", features=["derive"]}
+serde_json = {version = "1.0.143"}
+clap = {version = "4.5.47"}
+inquire = { version = "0.7.5"}
+anyhow={version="1.0.99"}
